@@ -63,6 +63,10 @@ Comment exploiter les données du commerce international et les indicateurs logi
 
 ![Analyse commerce et logistique](./dashboard_analyse_commerce_logistique.png.png)
 
+### 📑 Présentation du projet
+
+[📥 Télécharger la présentation de soutenance (PowerPoint)](./Présentation_Global_Supply_Chain_Analytics.pptx)
+
 ### 📈 Résultats principaux
 
 La segmentation K-Means a permis d'identifier trois profils logistiques parmi les dix pays étudiés :
