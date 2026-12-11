@@ -40,6 +40,18 @@ Comment exploiter les données du commerce international et les indicateurs logi
 6. Analyse exploratoire des relations entre commerce et logistique.
 7. Création de tableaux de bord avec Power BI.
 
+### 📓 Notebooks du projet
+
+Les notebooks sont disponibles dans le dossier [`notebooks/`](./notebooks/).
+
+| Notebook | Description |
+|---|---|
+| `01_Collecte_Donnees_Supply_Chain.ipynb` | Collecte et préparation des données UN Comtrade et World Bank LPI. |
+| `02_MongoDB_Jointure_Supply_Chain.ipynb` | Stockage des données et intégration avec un pipeline d'agrégation MongoDB `$lookup`. |
+| `03_Traitement_PySpark_Supply_Chain.ipynb` | Traitements analytiques, agrégations et Machine Learning avec PySpark. |
+
+Les notebooks sont présentés dans l'ordre logique de réalisation du projet.
+
 ### 📊 Analyses réalisées
 
 - Évolution des exportations et importations.
