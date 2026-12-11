@@ -77,15 +77,15 @@ Ces fichiers regroupent les données préparées pour les tableaux de bord Power
 
 #### 1. Vue générale du commerce international
 
-![Vue générale](./dashboard_vue_generale.png.png)
+![Vue générale du commerce international](./dashboards/dashboard_vue_generale.png)
 
 #### 2. Segmentation des pays — K-Means
 
-![Segmentation K-Means](./dashboard_segmentation_kmeans.png.png)
+![Segmentation des pays - K-Means](./dashboards/dashboard_segmentation_kmeans.png)
 
 #### 3. Analyse commerce & logistique
 
-![Analyse commerce et logistique](./dashboard_analyse_commerce_logistique.png.png)
+![Analyse commerce et logistique](./dashboards/dashboard_analyse_commerce_logistique.png)
 
 ### 📑 Présentation du projet
 
