@@ -52,6 +52,18 @@ Les notebooks sont disponibles dans le dossier [`notebooks/`](./notebooks/).
 
 Les notebooks sont présentés dans l'ordre logique de réalisation du projet.
 
+### 📂 Jeux de données
+
+Les fichiers Excel utilisés pour les analyses et la restitution sont disponibles dans le dossier [`data/`](./data/).
+
+| Fichier | Contenu |
+|---|---|
+| `Donnees_Supply_Chain_PowerBI.xlsx` | Trade_Annuel et Indicateurs_Annuels |
+| `Performance_Logistique_LPI.xlsx` | Performance_LPI |
+| `Resultats_Machine_Learning.xlsx` | Clusters_Pays et Profils_Clusters |
+
+Ces fichiers regroupent les données préparées pour les tableaux de bord Power BI et les résultats des analyses de Machine Learning.
+
 ### 📊 Analyses réalisées
 
 - Évolution des exportations et importations.
