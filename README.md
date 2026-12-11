@@ -53,15 +53,15 @@ Comment exploiter les données du commerce international et les indicateurs logi
 
 #### 1. Vue générale du commerce international
 
-![Vue générale du commerce international](dashboard_vue_generale.png)
+![Vue générale](./dashboard_vue_generale.png)
 
 #### 2. Segmentation des pays — K-Means
 
-![Segmentation des pays avec K-Means](dashboard_segmentation_kmeans.png)
+![Segmentation K-Means](./dashboard_segmentation_kmeans.png)
 
 #### 3. Analyse commerce & logistique
 
-![Analyse commerce et logistique](dashboard_analyse_commerce_logistique.png)
+![Analyse commerce et logistique](./dashboard_analyse_commerce_logistique.png)
 
 ### 📈 Résultats principaux
 
